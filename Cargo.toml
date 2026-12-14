@@ -3,6 +3,7 @@ name = "tauri-plugin-subscriptions"
 version = "0.1.0"
 description = "Stream Rust values to the Tauri frontend, cancelled when the frontend unsubscribes or reloads"
 edition = "2021"
+license = "MIT"
 exclude = ["/dist", "/guest-js", "/node_modules"]
 
 [dependencies]
